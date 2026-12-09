@@ -78,7 +78,7 @@ hideCTA: true
           <option>General enquiry</option>
           <option>New client — day-to-day bookkeeping</option>
           <option>Payroll support</option>
-          <option>BAS &amp; GST reporting</option>
+          <option>Reporting for your accountant</option>
           <option>Software setup / training</option>
           <option>Strategic advisory</option>
         </select>

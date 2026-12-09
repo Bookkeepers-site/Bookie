@@ -39,7 +39,7 @@ We take the stress out of bookkeeping so you can focus on running and growing yo
       <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
     </div>
     <h3>On Time</h3>
-    <p>BAS lodgements, payroll, super — never late, never stressed, never another last-minute scramble.</p>
+    <p>Keep your books and payroll records up to date and ready when you need them.</p>
   </div>
   <div class="value-card">
     <div class="value-icon">
@@ -70,7 +70,6 @@ We take the stress out of bookkeeping so you can focus on running and growing yo
     <p>What I bring isn't just data entry. It's a strategic eye on what the numbers are telling you, and a calm voice in your inbox when things get tricky. I'm continuously training through the <strong>Bookkeeping Institute of Australia</strong> and <strong>Strategic Bookkeeper</strong> programs, and I'm a member of the <strong>Institute of Certified Bookkeepers</strong> and the <strong>Australian Bookkeepers Network</strong> — because the legislation keeps moving, and so do I.</p>
     <p>When I'm not working, I'm probably wrangling my two cats (Vincent and AJ — who absolutely run the office) or experimenting with some new piece of automation to make our practice run a little smoother.</p>
     <ul class="team-credentials">
-      <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg> Registered BAS Agent</li>
       <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg> Xero, MYOB &amp; QuickBooks certified</li>
       <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg> Member, Institute of Certified Bookkeepers (ICB)</li>
       <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg> Australian Bookkeepers Network</li>
